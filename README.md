@@ -57,84 +57,8 @@ and turning ideas into real-world projects.
 ### 🔧 Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,cloudflare" />
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
 </p>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🛒 iOne Clone
-
-A frontend website clone project.
-
-**Tech Stack:**
-- Angular
-- Tailwind CSS
-- Swiper
-- AOS
-
-<a href="https://clone-ione.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-Visit_Project-2563EB?style=for-the-badge" />
-</a>
-
-</td>
-<td width="50%">
-
-### 🎬 Movie Streaming
-
-A movie browsing and streaming interface using movie data from TMDB.
-
-**Tech Stack:**
-- React
-- Vite
-- Tailwind CSS
-- TMDB API
-
-<a href="https://movie-stream-omega.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-Visit_Project-2563EB?style=for-the-badge" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 👕 Jersey Website
-
-A jersey shopping website interface.
-
-**Tech Stack:**
-- HTML
-- CSS
-
-<a href="https://web1-jersey.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-Visit_Project-2563EB?style=for-the-badge" />
-</a>
-
-</td>
-<td width="50%">
-
-### 🌐 Personal Portfolio
-
-My personal portfolio showcasing my skills and projects.
-
-**Tech Stack:**
-- React
-- Vite
-- Tailwind CSS
-
-<a href="https://portfolio-cyan-mu-95.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-Visit_Portfolio-2563EB?style=for-the-badge" />
-</a>
-
-</td>
-</tr>
-</table>
 
 ## 📊 GitHub Statistics
 

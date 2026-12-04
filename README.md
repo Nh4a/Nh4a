@@ -3,7 +3,7 @@
 
 # 👋 Hi, I'm Panha
 
-### 💻 Full Stack Developer | MIS Student
+### 💻  MIS Student
 
 Building web applications, exploring backend engineering,
 and turning ideas into real-world projects.

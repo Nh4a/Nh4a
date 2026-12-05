@@ -94,7 +94,7 @@ and turning ideas into real-world projects.
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://portfolio-cyan-mu-95.vercel.app">
+<a href="https://www.panha-yin.site/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
